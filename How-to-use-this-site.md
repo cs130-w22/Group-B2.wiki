@@ -3,7 +3,7 @@
 Below will be a step-by-step guide on how to make use of this site.
 
 1. Access the page through [here](https://www.google.com) and you will be redirected to the login page.
-    ![alt text](./img/loginPage.png "Login Page")
+    ![alt text](https://github.com/cs130-w22/Group-B2/blob/main/img/loginPage.png "Login Page")
 2. If you are a new user, you can create an account by just clicking "Create Account", which should redirect to this page:
     ![alt text](./img/createAccountPage.png "Create Account Page")
 3. Once created, you should get an alert window that says account created, and will redirect you to the home page. If so, then log in to see if your account is created. If so, you should be able to be redirected to the catalog page, which looks like this:
