@@ -1,4 +1,4 @@
-# How to user this site
+# How to use this site
 
 Below will be a step-by-step guide on how to make use of this site.
 
