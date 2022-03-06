@@ -9,7 +9,7 @@ Main Dependencies for this application
     * API to make Google Maps with our custom markers
 
 This sectio, however, will talk about AWS Dynamo DB mostly, since our application use this the most. This is web service that allow us to store all infomation in the cloud. Dynamo DB is like hash maps in many programming languages data structure, except tables do not need to have a predefined attributes. Below is a screenshot of our tables in AWS console we have for this application.
-![alt text](./img/dynamodb.png "Dynamo DB Table in AWS Console")
+![alt text](https://github.com/cs130-w22/Group-B2/blob/main/img/dynamodb.png "Dynamo DB Table in AWS Console")
 
 Below are all the tables and its attributes we use for this application
 * `ProductCatalog`: A table of all product posts
