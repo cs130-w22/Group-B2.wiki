@@ -2,7 +2,7 @@
 
 Below will be a step-by-step guide on how to make use of this site.
 
-1. Access the page through [here](https://www.google.com) and you will be redirected to the login page.
+1. Access the page through [here](http://13.57.212.189/Group-B2/loginPage.html) and you will be redirected to the login page. If you happen to be looking at this in Spring quarter of 2022 and after, this link will most likely not work since this link is for demonstration purpose for the class and will deactivate my AWS account.
     ![alt text](https://github.com/cs130-w22/Group-B2/blob/main/img/loginPage.png "Login Page")
 2. If you are a new user, you can create an account by just clicking "Create Account", which should redirect to this page:
     ![alt text](https://github.com/cs130-w22/Group-B2/blob/main/img/createAccountPage.png "Create Account Page")
